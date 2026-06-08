@@ -17,9 +17,7 @@ st.title("🏠 Denmark Household Stress Dashboard")
 # LOAD DATA
 # ---------------------------------------------------
 
-df = pd.read_csv(
-    r"D:\sp_python\ReDI_Data_Analytics\Project\Municipality_Stress.csv"
-)
+df = pd.read_csv("Municipality_Stress.csv")
 
 # ---------------------------------------------------
 # SIDEBAR FILTERS
